@@ -25,3 +25,7 @@ Module: ESP32-WROVER-E (shield text, top line probably N8R8, not fully legible)
 
 Kit: Espressif ESP32-DEV KIT C-VE, Conrad article 002383855
 
+
+## Gate 2, model parity (13 Dec 2026)
+Input: the golden features are copied in, so the checker's feature check passes trivially and proves nothing. Computed on the board: standardised values, PCA scores, hidden activations, window probabilities, recording scores and decisions. check_board.py: 5 of 5 golden recordings PASS (274 checks each, worst check 0.029 of its tolerance), decisions match the reference.
+Timing, model loaded once, 1,000 calls, ticks_diff: median 6.95 ms, p95 10.7 ms per window (model step only). Model load 71 ms, about 9.9 KB heap. This is not a feature, filter or real-time result.
