@@ -43,3 +43,10 @@ One window of 32,000 samples in pure MicroPython (biquad loops on array('f')): h
 With @micropython.native on the filter loop: 16.6 s (high-pass 8.8 s, pre-emphasis 1.8 s, notch x2 5.9 s), about 8% faster.
 
 D1 decision (14 Dec 2026): filters in pure MicroPython, checked on the 5 golden recordings only (about 16-18 s per window, so 45 windows take roughly 13 minutes). Not real-time. ulab is reconsidered at the Gate 5 go/no-go (17 Dec). The ulab firmware found in the lab (MicroPython v1.20, built for M5Stack Core2 with 16 MB flash) was not flashed: it is for a different board and older than the v1.29.0 used for all measurements here.
+
+## Gate 5, first look: one 65,536-point FFT (14 Dec 2026)
+
+Pure MicroPython, iterative radix-2, float32 (array('f')), twiddle tables in RAM, synthetic input (board/gate5_fft_time.py). Four buffers (two 256 KB signal buffers, two 128 KB twiddle tables) allocated without a memory error; free heap 4,181,920 B before.
+Timing, one 65,536-point FFT: setup 5.8 s, bit reversal 6.0 s, butterflies 143.4 s, total 149.3 s.
+Accuracy check, bin 5 against a direct sum with an integer-reduced angle: FFT -0.20360058 / -0.0062186328, direct -0.20360008 / -0.006217432 (differences 5e-7 and 1.2e-6).
+This is a timing and accuracy look only. No Bluestein DFT, STFT, feature or golden comparison has been run. Gate 5 go/no-go: not taken yet.
