@@ -1,0 +1,135 @@
+import struct
+import emlearn_iir
+from array import array
+from math import sqrt
+import hashlib, binascii
+
+NAME = 'H_10_0'
+K = 0
+PEAK_TARGET = 0.8912509083747864
+N = 32000
+PAD = 9
+PROBES = (0, 1, 2, 3, 4, 5, 10, 100, 1000, 8000, 16000, 24000, 31990, 31995, 31999)
+
+HP = [
+    (0.9384318012763266, -0.9384318012763266, 0.0, -0.9614814515953285, 0.0),
+    (1.0, -2.0, 1.0, -1.936937343346109, 0.938431804016836),
+    (1.0, -2.0, 1.0, -1.9745034942895083, 0.9760269394471773),
+]
+NOTCH = (0.9996728578106041, -1.9989603227048793, 0.9996728578106041,
+         -1.9989603227048793, 0.9993457156212082)
+ZI = 0.00032714218939589035
+c = []
+for b0, b1, b2, a1, a2 in HP:
+    c += [b0, b1, b2, 1.0, a1, a2]
+HP_C = array('f', c)
+PRE_C = array('f', [1.0, -0.97, 0.0, 1.0, 0.0, 0.0])
+n0, n1, n2, na1, na2 = NOTCH
+NOTCH_C = array('f', [n0, n1, n2, 1.0, na1, na2])
+
+def notch_pass(v):
+    x0 = v[0]
+    for i in range(len(v)):
+        v[i] -= x0
+    emlearn_iir.new(NOTCH_C).run(v)
+    for i in range(len(v)):
+        v[i] += x0
+
+def load_pcm(path):
+    with open(path, 'rb') as f:
+        d = f.read()
+    i = 12
+    while i < len(d) - 8:
+        cid = d[i:i+4]
+        size = struct.unpack('<I', d[i+4:i+8])[0]
+        if cid == b'data':
+            return array('h', d[i+8:i+8+size])
+        i += 8 + size + (size & 1)
+    raise ValueError('no data chunk')
+
+def biquad(v, s, z1, z2):
+    b0, b1, b2, a1, a2 = s
+    for i in range(len(v)):
+        u = v[i]
+        y = b0 * u + z1
+        z1 = b1 * u - a1 * y + z2
+        z2 = b2 * u - a2 * y
+        v[i] = y
+
+def rev(v):
+    i = 0
+    j = len(v) - 1
+    while i < j:
+        t = v[i]
+        v[i] = v[j]
+        v[j] = t
+        i += 1
+        j -= 1
+
+def stats(tag, v):
+    s = 0.0
+    s2 = 0.0
+    pk = 0.0
+    for i in range(N):
+        u = v[i]
+        s += u
+        s2 += u * u
+        a = abs(u)
+        if a > pk:
+            pk = a
+    vals = [pk, sqrt(s2 / N), s / N] + [v[i] for i in PROBES]
+    print(tag, ' '.join([str(x) for x in vals]))
+
+pcm = load_pcm(NAME + '_mic_16000Hz.wav')
+peak = max(max(pcm), -min(pcm))
+gain = min(1, PEAK_TARGET / (peak / 32768))
+start = K * 16000
+
+n = array('h', bytes(64000))
+for i in range(N):
+    v = (pcm[start + i] / 32768) * gain
+    if v > 1:
+        v = 1
+    if v < -1:
+        v = -1
+    n[i] = int(v * 32767)
+
+w = array('h', bytes(64000))
+for i in range(N):
+    x = n[i] / 32767
+    if x > 1:
+        x = 1
+    if x < -1:
+        x = -1
+    w[i] = int(x * 32767)
+
+h = hashlib.sha256()
+h.update(w)
+print(K + 1, binascii.hexlify(h.digest()).decode(), sum(w), min(w), max(w))
+
+sig = array('f', bytes(4 * N))
+for i in range(N):
+    sig[i] = w[i] / 32768
+
+emlearn_iir.new(HP_C).run(sig)
+
+stats('hp', sig)
+
+emlearn_iir.new(PRE_C).run(sig)
+
+stats('pre', sig)
+
+ext = array('f', bytes(4 * (N + 2 * PAD)))
+for i in range(PAD):
+    ext[i] = 2 * sig[0] - sig[PAD - i]
+for i in range(N):
+    ext[PAD + i] = sig[i]
+for j in range(PAD):
+    ext[PAD + N + j] = 2 * sig[N - 1] - sig[N - 2 - j]
+notch_pass(ext)
+rev(ext)
+notch_pass(ext)
+rev(ext)
+for i in range(N):
+    sig[i] = ext[PAD + i]
+stats('notch', sig)
