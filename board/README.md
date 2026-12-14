@@ -34,4 +34,6 @@ Limits: the gain was 1.0 on all five recordings, so the gain-below-1 (scaling) b
 
 One window of 32,000 samples in pure MicroPython (biquad loops on array('f')): high-pass 9.7 s, pre-emphasis 1.8 s, notch (two passes, without the 9-sample padding) 6.5 s, total 18.0 s. Synthetic input, so this is a timing look only and checks no values. ulab is not in this build. This is over the plan's 5 s limit, so decision D1 applies.
 
-D1 decision: not taken yet.
+With @micropython.native on the filter loop: 16.6 s (high-pass 8.8 s, pre-emphasis 1.8 s, notch x2 5.9 s), about 8% faster.
+
+D1 decision (14 Dec 2026): filters in pure MicroPython, checked on the 5 golden recordings only (about 16-18 s per window, so 45 windows take roughly 13 minutes). Not real-time. ulab is reconsidered at the Gate 5 go/no-go (17 Dec). The ulab firmware found in the lab (MicroPython v1.20, built for M5Stack Core2 with 16 MB flash) was not flashed: it is for a different board and older than the v1.29.0 used for all measurements here.
