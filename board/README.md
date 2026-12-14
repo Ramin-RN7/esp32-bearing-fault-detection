@@ -1,4 +1,4 @@
-Status (14 Dec 2026): Gates 1 to 3 passed on this board: Gate 2 (model parity) and Gate 3 (WAV to PCM). Filters, features and real-time operation are not done.
+Status (14 Dec 2026): Gates 1 to 4 passed on this board: Gate 2 (model parity), Gate 3 (WAV to PCM) and Gate 4 (high-pass, pre-emphasis and notch filters). Features (Gate 5), the full run (Gate 6) and real-time operation are not done.
 
 ## Board facts (Gate 1, 13 Dec 2026)
 
@@ -30,7 +30,13 @@ Result: 5 of 5 golden recordings PASS (H_10_0, B_11_2, C_19_2, H_13_0, H_2_0): 9
 
 Limits: the gain was 1.0 on all five recordings, so the gain-below-1 (scaling) branch was not exercised. No timing was measured for this gate. PCM only: no filter, feature or real-time result.
 
-## Gate 4, first timing look (14 Dec 2026)
+## Gate 4, filters (14 Dec 2026)
+
+The board cuts each window as in Gate 3, then runs the high-pass (5th-order Butterworth, 3 biquads), pre-emphasis (0.97) and the zero-phase 50 Hz notch with the 9-sample odd padding, in pure MicroPython float32 (board/gate4_filters.py). For each stage it prints peak, rms, mean and 15 probe samples; board/compare_stage.py compares them with reference/a5/golden/ at the contract tolerances (high-pass 2e-4, pre-emphasis 1e-4, notch 4e-3 of the window peak), and also checks the window's PCM hash.
+
+Result: 45 of 45 windows PASS (all 9 windows of H_10_0, B_11_2, C_19_2, H_13_0, H_2_0). The check compares peak, rms, mean and 15 probe samples per stage, not every sample. Gain was 1.0 on all five recordings. Speed: about 16-18 s per window (see the timing look below); not real-time. No feature, FFT or model-from-board-signal result yet.
+
+### Timing look
 
 One window of 32,000 samples in pure MicroPython (biquad loops on array('f')): high-pass 9.7 s, pre-emphasis 1.8 s, notch (two passes, without the 9-sample padding) 6.5 s, total 18.0 s. Synthetic input, so this is a timing look only and checks no values. ulab is not in this build. This is over the plan's 5 s limit, so decision D1 applies.
 
