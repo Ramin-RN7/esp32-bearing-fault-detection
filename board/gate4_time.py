@@ -1,4 +1,5 @@
 import time
+import micropython
 from array import array
 
 N = 32000
@@ -14,6 +15,7 @@ HP = [
 NOTCH = (0.9996728578106041, -1.9989603227048793, 0.9996728578106041,
          -1.9989603227048793, 0.9993457156212082)
 
+@micropython.native
 def biquad(v, s):
     b0, b1, b2, a1, a2 = s
     z1 = 0.0
