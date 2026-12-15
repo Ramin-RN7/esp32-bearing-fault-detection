@@ -1,0 +1,62 @@
+2026-12-14 15:17:25 to do: 1 recordings
+2026-12-14 15:19:24 H_10_0 window 1: P(fault) 0.009113, 117 s
+2026-12-14 15:21:23 H_10_0 window 2: P(fault) 0.009539, 119 s
+2026-12-14 15:23:20 H_10_0 window 3: P(fault) 0.009330, 117 s
+2026-12-14 15:25:17 H_10_0 window 4: P(fault) 0.009066, 117 s
+2026-12-14 15:27:15 H_10_0 window 5: P(fault) 0.007592, 118 s
+2026-12-14 15:29:12 H_10_0 window 6: P(fault) 0.009873, 117 s
+2026-12-14 15:31:09 H_10_0 window 7: P(fault) 0.008554, 117 s
+2026-12-14 15:33:07 H_10_0 window 8: P(fault) 0.008482, 118 s
+2026-12-14 15:35:04 H_10_0 window 9: P(fault) 0.008386, 117 s
+2026-12-14 15:35:04 H_10_0: written H_10_0.json, score 0.008882, decision 0, 1057 s
+2026-12-14 15:35:04 CHECK Traceback (most recent call last):
+  File "C:\Users\ramin\esp32-bearing-fault-detection\scripts\check_board.py", line 33, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+2026-12-14 15:35:04 finished this run: 1 recordings written, 59 without a result file
+2026-12-14 15:54:32 to do: 59 recordings (limit 4)
+2026-12-14 15:56:32 B_11_2 window 1: P(fault) 0.638841, 118 s
+2026-12-14 15:58:30 B_11_2 window 2: P(fault) 0.665285, 118 s
+2026-12-14 16:00:28 B_11_2 window 3: P(fault) 0.652155, 118 s
+2026-12-14 16:02:25 B_11_2 window 4: P(fault) 0.743075, 117 s
+2026-12-14 16:04:23 B_11_2 window 5: P(fault) 0.651743, 118 s
+2026-12-14 16:06:21 B_11_2 window 6: P(fault) 0.713971, 118 s
+2026-12-14 16:08:19 B_11_2 window 7: P(fault) 0.629534, 117 s
+2026-12-14 16:10:17 B_11_2 window 8: P(fault) 0.631841, 118 s
+2026-12-14 16:12:15 B_11_2 window 9: P(fault) 0.456751, 118 s
+2026-12-14 16:12:15 B_11_2: written B_11_2.json, score 0.642577, decision 1, 1061 s
+2026-12-14 16:12:17 CHECK B_11_2 (models/lobo_bearing_11.json; held-out fold model): PASS; 238 checks, worst recording score at 0.0653 of its tolerance; decision 1 (reference 1)
+2026-12-14 16:14:18 H_13_0 window 1: P(fault) 0.598527, 119 s
+2026-12-14 16:16:17 H_13_0 window 2: P(fault) 0.545397, 119 s
+2026-12-14 16:18:14 H_13_0 window 3: P(fault) 0.842350, 117 s
+2026-12-14 16:20:10 H_13_0 window 4: P(fault) 0.692756, 117 s
+2026-12-14 16:22:09 H_13_0 window 5: P(fault) 0.539020, 118 s
+2026-12-14 16:24:07 H_13_0 window 6: P(fault) 0.878455, 118 s
+2026-12-14 16:26:04 H_13_0 window 7: P(fault) 0.861054, 118 s
+2026-12-14 16:28:01 H_13_0 window 8: P(fault) 0.859614, 117 s
+2026-12-14 16:29:58 H_13_0 window 9: P(fault) 0.735953, 117 s
+2026-12-14 16:29:58 H_13_0: written H_13_0.json, score 0.728125, decision 1, 1059 s
+2026-12-14 16:30:00 CHECK H_13_0 (models/lobo_bearing_13.json; held-out fold model): PASS; 238 checks, worst recording score at 0.0749 of its tolerance; decision 1 (reference 1)
+2026-12-14 16:31:59 C_19_2 window 1: P(fault) 0.080093, 117 s
+2026-12-14 16:33:56 C_19_2 window 2: P(fault) 0.062467, 117 s
+2026-12-14 16:35:54 C_19_2 window 3: P(fault) 0.061160, 118 s
+2026-12-14 16:37:52 C_19_2 window 4: P(fault) 0.063785, 117 s
+2026-12-14 16:39:49 C_19_2 window 5: P(fault) 0.404084, 118 s
+2026-12-14 16:41:48 C_19_2 window 6: P(fault) 0.081446, 119 s
+2026-12-14 16:43:46 C_19_2 window 7: P(fault) 0.058990, 117 s
+2026-12-14 16:45:43 C_19_2 window 8: P(fault) 0.077156, 117 s
+2026-12-14 16:47:40 C_19_2 window 9: P(fault) 0.053131, 117 s
+2026-12-14 16:47:40 C_19_2: written C_19_2.json, score 0.104701, decision 0, 1058 s
+2026-12-14 16:47:42 CHECK C_19_2 (models/lobo_bearing_19.json; held-out fold model): PASS; 238 checks, worst window 9 peak_to_peak at 0.019 of its tolerance; decision 0 (reference 0)
+2026-12-14 16:49:42 H_2_0 window 1: P(fault) 0.000041, 118 s
+2026-12-14 16:51:39 H_2_0 window 2: P(fault) 0.000042, 117 s
+2026-12-14 16:53:36 H_2_0 window 3: P(fault) 0.000039, 117 s
+2026-12-14 16:55:32 H_2_0 window 4: P(fault) 0.000038, 116 s
+2026-12-14 16:57:30 H_2_0 window 5: P(fault) 0.000036, 118 s
+2026-12-14 16:59:28 H_2_0 window 6: P(fault) 0.000034, 118 s
+2026-12-14 17:01:26 H_2_0 window 7: P(fault) 0.000033, 118 s
+2026-12-14 17:03:24 H_2_0 window 8: P(fault) 0.000031, 118 s
+2026-12-14 17:05:20 H_2_0 window 9: P(fault) 0.000025, 116 s
+2026-12-14 17:05:20 H_2_0: written H_2_0.json, score 0.000035, decision 0, 1056 s
+2026-12-14 17:05:22 CHECK H_2_0 (models/lobo_bearing_02.json; held-out fold model): PASS; 238 checks, worst window 9 bp_3k_4k at 0.16 of its tolerance; decision 0 (reference 0)
+2026-12-14 17:05:22 finished this run: 4 recordings written, 55 without a result file
