@@ -182,3 +182,547 @@ ModuleNotFoundError: No module named 'numpy'
 2026-12-15 07:36:35 H_20_0: written H_20_0.json, score 0.001317, decision 0, 1064 s
 2026-12-15 07:36:38 CHECK H_20_0 (models/lobo_bearing_20.json; held-out fold model): PASS; 238 checks, worst window 6 rolloff_hz at 0.0267 of its tolerance; decision 0 (reference 0)
 2026-12-15 07:36:38 finished this run: 10 recordings written, 45 without a result file
+2026-12-15 08:09:08 to do: 45 recordings (limit 20)
+2026-12-15 08:09:09 H_3_0: copying WAV (320044 bytes) and lobo_bearing_03.json
+2026-12-15 08:13:21 H_3_0 window 1: P(fault) 0.012366, 118 s
+2026-12-15 08:15:19 H_3_0 window 2: P(fault) 0.010974, 118 s
+2026-12-15 08:17:18 H_3_0 window 3: P(fault) 0.011643, 118 s
+2026-12-15 08:19:15 H_3_0 window 4: P(fault) 0.013460, 118 s
+2026-12-15 08:21:14 H_3_0 window 5: P(fault) 0.020612, 118 s
+2026-12-15 08:23:11 H_3_0 window 6: P(fault) 0.023474, 118 s
+2026-12-15 08:25:10 H_3_0 window 7: P(fault) 0.009408, 118 s
+2026-12-15 08:27:08 H_3_0 window 8: P(fault) 0.015722, 119 s
+2026-12-15 08:29:08 H_3_0 window 9: P(fault) 0.032167, 120 s
+2026-12-15 08:29:09 H_3_0: written H_3_0.json, score 0.016647, decision 0, 1065 s
+2026-12-15 08:29:11 CHECK H_3_0 (models/lobo_bearing_03.json; held-out fold model): PASS; 238 checks, worst window 2 zero_crossing_rate at 0.0186 of its tolerance; decision 0 (reference 0)
+2026-12-15 08:29:12 H_4_0: copying WAV (320044 bytes) and lobo_bearing_04.json
+2026-12-15 08:33:26 H_4_0 window 1: P(fault) 0.027379, 118 s
+2026-12-15 08:35:24 H_4_0 window 2: P(fault) 0.107146, 118 s
+2026-12-15 08:37:22 H_4_0 window 3: P(fault) 0.080333, 118 s
+2026-12-15 08:39:21 H_4_0 window 4: P(fault) 0.078069, 119 s
+2026-12-15 08:41:19 H_4_0 window 5: P(fault) 0.055796, 118 s
+2026-12-15 08:43:17 H_4_0 window 6: P(fault) 0.054665, 118 s
+2026-12-15 08:45:15 H_4_0 window 7: P(fault) 0.057359, 118 s
+2026-12-15 08:47:13 H_4_0 window 8: P(fault) 0.039903, 118 s
+2026-12-15 08:49:11 H_4_0 window 9: P(fault) 0.051810, 118 s
+2026-12-15 08:49:12 H_4_0: written H_4_0.json, score 0.061385, decision 0, 1064 s
+2026-12-15 08:49:13 CHECK H_4_0 (models/lobo_bearing_04.json; held-out fold model): PASS; 238 checks, worst window 2 zero_crossing_rate at 0.0124 of its tolerance; decision 0 (reference 0)
+2026-12-15 08:49:15 H_5_0: copying WAV (320044 bytes) and lobo_bearing_05.json
+2026-12-15 08:53:28 H_5_0 window 1: P(fault) 0.120305, 118 s
+2026-12-15 08:55:26 H_5_0 window 2: P(fault) 0.117011, 118 s
+2026-12-15 08:57:24 H_5_0 window 3: P(fault) 0.182948, 118 s
+2026-12-15 08:59:24 H_5_0 window 4: P(fault) 0.159862, 120 s
+2026-12-15 09:01:22 H_5_0 window 5: P(fault) 0.192141, 118 s
+2026-12-15 09:03:20 H_5_0 window 6: P(fault) 0.233816, 118 s
+2026-12-15 09:05:18 H_5_0 window 7: P(fault) 0.168475, 118 s
+2026-12-15 09:07:17 H_5_0 window 8: P(fault) 0.194978, 118 s
+2026-12-15 09:09:14 H_5_0 window 9: P(fault) 0.086660, 117 s
+2026-12-15 09:09:15 H_5_0: written H_5_0.json, score 0.161800, decision 0, 1064 s
+2026-12-15 09:09:21 CHECK H_5_0 (models/lobo_bearing_05.json; held-out fold model): PASS; 238 checks, worst window 2 rolloff_hz at 0.0267 of its tolerance; decision 0 (reference 0)
+2026-12-15 09:09:22 H_6_0: copying WAV (320044 bytes) and lobo_bearing_06.json
+2026-12-15 09:13:36 H_6_0 window 1: P(fault) 0.019859, 118 s
+2026-12-15 09:15:37 H_6_0 window 2: P(fault) 0.015171, 120 s
+2026-12-15 09:17:35 H_6_0 window 3: P(fault) 0.014459, 118 s
+2026-12-15 09:19:32 H_6_0 window 4: P(fault) 0.015573, 117 s
+2026-12-15 09:21:32 H_6_0 window 5: P(fault) 0.019555, 120 s
+2026-12-15 09:23:30 H_6_0 window 6: P(fault) 0.017942, 118 s
+2026-12-15 09:25:29 H_6_0 window 7: P(fault) 0.016032, 119 s
+2026-12-15 09:27:27 H_6_0 window 8: P(fault) 0.017259, 119 s
+2026-12-15 09:29:25 H_6_0 window 9: P(fault) 0.015026, 117 s
+2026-12-15 09:29:25 H_6_0: written H_6_0.json, score 0.016764, decision 0, 1067 s
+2026-12-15 09:29:27 CHECK H_6_0 (models/lobo_bearing_06.json; held-out fold model): PASS; 238 checks, worst window 9 max_abs at 0.0107 of its tolerance; decision 0 (reference 0)
+2026-12-15 09:29:29 H_7_0: copying WAV (320044 bytes) and lobo_bearing_07.json
+2026-12-15 09:33:45 H_7_0 window 1: P(fault) 0.001023, 119 s
+2026-12-15 09:35:43 H_7_0 window 2: P(fault) 0.001484, 118 s
+2026-12-15 09:37:42 H_7_0 window 3: P(fault) 0.001960, 119 s
+2026-12-15 09:39:40 H_7_0 window 4: P(fault) 0.000707, 119 s
+2026-12-15 09:41:40 H_7_0 window 5: P(fault) 0.000748, 119 s
+2026-12-15 09:43:38 H_7_0 window 6: P(fault) 0.000882, 119 s
+2026-12-15 09:45:35 H_7_0 window 7: P(fault) 0.000792, 117 s
+2026-12-15 09:47:33 H_7_0 window 8: P(fault) 0.001385, 118 s
+2026-12-15 09:49:31 H_7_0 window 9: P(fault) 0.001354, 117 s
+2026-12-15 09:49:32 H_7_0: written H_7_0.json, score 0.001148, decision 0, 1066 s
+2026-12-15 09:49:35 CHECK H_7_0 (models/lobo_bearing_07.json; held-out fold model): PASS; 238 checks, worst window 8 peak_to_peak at 0.0269 of its tolerance; decision 0 (reference 0)
+2026-12-15 09:49:37 H_8_0: copying WAV (320044 bytes) and lobo_bearing_08.json
+2026-12-15 09:53:52 H_8_0 window 1: P(fault) 0.000730, 119 s
+2026-12-15 09:55:49 H_8_0 window 2: P(fault) 0.000698, 118 s
+2026-12-15 09:57:48 H_8_0 window 3: P(fault) 0.000928, 119 s
+2026-12-15 09:59:46 H_8_0 window 4: P(fault) 0.000976, 118 s
+2026-12-15 10:01:45 H_8_0 window 5: P(fault) 0.000814, 119 s
+2026-12-15 10:03:44 H_8_0 window 6: P(fault) 0.000962, 119 s
+2026-12-15 10:05:43 H_8_0 window 7: P(fault) 0.000829, 119 s
+2026-12-15 10:07:42 H_8_0 window 8: P(fault) 0.000861, 119 s
+2026-12-15 10:09:40 H_8_0 window 9: P(fault) 0.000955, 118 s
+2026-12-15 10:09:41 H_8_0: written H_8_0.json, score 0.000861, decision 0, 1068 s
+2026-12-15 10:09:43 CHECK H_8_0 (models/lobo_bearing_08.json; held-out fold model): PASS; 238 checks, worst window 9 rolloff_hz at 0.0267 of its tolerance; decision 0 (reference 0)
+2026-12-15 10:09:45 H_9_0: copying WAV (320044 bytes) and lobo_bearing_09.json
+2026-12-15 10:14:00 H_9_0 window 1: P(fault) 0.000027, 119 s
+2026-12-15 10:16:01 H_9_0 window 2: P(fault) 0.000033, 121 s
+2026-12-15 10:18:00 H_9_0 window 3: P(fault) 0.000033, 119 s
+2026-12-15 10:19:57 H_9_0 window 4: P(fault) 0.000029, 118 s
+2026-12-15 10:21:56 H_9_0 window 5: P(fault) 0.000030, 119 s
+2026-12-15 10:23:55 H_9_0 window 6: P(fault) 0.000028, 119 s
+2026-12-15 10:25:54 H_9_0 window 7: P(fault) 0.000028, 119 s
+2026-12-15 10:27:53 H_9_0 window 8: P(fault) 0.000033, 119 s
+2026-12-15 10:29:51 H_9_0 window 9: P(fault) 0.000026, 118 s
+2026-12-15 10:29:52 H_9_0: written H_9_0.json, score 0.000030, decision 0, 1070 s
+2026-12-15 10:29:54 CHECK H_9_0 (models/lobo_bearing_09.json; held-out fold model): PASS; 238 checks, worst window 5 mean at 0.0289 of its tolerance; decision 0 (reference 0)
+2026-12-15 10:29:56 B_11_1: copying WAV (320044 bytes) and lobo_bearing_11.json
+2026-12-15 10:34:09 B_11_1 window 1: P(fault) 0.952928, 118 s
+2026-12-15 10:36:08 B_11_1 window 2: P(fault) 0.498629, 119 s
+2026-12-15 10:38:06 B_11_1 window 3: P(fault) 0.463484, 118 s
+2026-12-15 10:40:05 B_11_1 window 4: P(fault) 0.968773, 119 s
+2026-12-15 10:42:04 B_11_1 window 5: P(fault) 0.982457, 119 s
+2026-12-15 10:44:03 B_11_1 window 6: P(fault) 0.936620, 119 s
+2026-12-15 10:46:01 B_11_1 window 7: P(fault) 0.964973, 118 s
+2026-12-15 10:48:00 B_11_1 window 8: P(fault) 0.435946, 119 s
+2026-12-15 10:49:58 B_11_1 window 9: P(fault) 0.992941, 118 s
+2026-12-15 10:49:59 B_11_1: written B_11_1.json, score 0.799639, decision 1, 1068 s
+2026-12-15 10:50:01 CHECK B_11_1 (models/lobo_bearing_11.json; held-out fold model): PASS; 238 checks, worst window 8 probability at 0.0241 of its tolerance; decision 1 (reference 1)
+2026-12-15 10:50:03 B_12_1: copying WAV (320044 bytes) and lobo_bearing_12.json
+2026-12-15 10:54:16 B_12_1 window 1: P(fault) 0.642063, 118 s
+2026-12-15 10:56:14 B_12_1 window 2: P(fault) 0.836224, 119 s
+2026-12-15 10:58:12 B_12_1 window 3: P(fault) 0.792544, 118 s
+2026-12-15 11:00:11 B_12_1 window 4: P(fault) 0.567783, 119 s
+2026-12-15 11:02:11 B_12_1 window 5: P(fault) 0.749820, 120 s
+2026-12-15 11:04:10 B_12_1 window 6: P(fault) 0.791804, 119 s
+2026-12-15 11:06:09 B_12_1 window 7: P(fault) 0.366246, 118 s
+2026-12-15 11:08:08 B_12_1 window 8: P(fault) 0.902159, 119 s
+2026-12-15 11:10:06 B_12_1 window 9: P(fault) 0.779061, 118 s
+2026-12-15 11:10:07 B_12_1: written B_12_1.json, score 0.714189, decision 1, 1069 s
+2026-12-15 11:10:09 CHECK B_12_1 (models/lobo_bearing_12.json; held-out fold model): PASS; 238 checks, worst recording score at 0.029 of its tolerance; decision 1 (reference 1)
+2026-12-15 11:10:11 B_12_2: copying WAV (320044 bytes) and lobo_bearing_12.json
+2026-12-15 11:14:29 B_12_2 window 1: P(fault) 0.998829, 120 s
+2026-12-15 11:16:26 B_12_2 window 2: P(fault) 0.993240, 117 s
+2026-12-15 11:18:24 B_12_2 window 3: P(fault) 0.997230, 118 s
+2026-12-15 11:20:23 B_12_2 window 4: P(fault) 0.997106, 119 s
+2026-12-15 11:22:20 B_12_2 window 5: P(fault) 0.992631, 118 s
+2026-12-15 11:24:18 B_12_2 window 6: P(fault) 0.994022, 118 s
+2026-12-15 11:26:16 B_12_2 window 7: P(fault) 0.996256, 118 s
+2026-12-15 11:28:14 B_12_2 window 8: P(fault) 0.995505, 118 s
+2026-12-15 11:30:13 B_12_2 window 9: P(fault) 0.992967, 119 s
+2026-12-15 11:30:13 B_12_2: written B_12_2.json, score 0.995310, decision 1, 1064 s
+2026-12-15 11:30:16 CHECK B_12_2 (models/lobo_bearing_12.json; held-out fold model): PASS; 238 checks, worst window 2 rolloff_hz at 0.0267 of its tolerance; decision 1 (reference 1)
+2026-12-15 11:30:17 B_13_1: copying WAV (320044 bytes) and lobo_bearing_13.json
+2026-12-15 11:34:28 B_13_1 window 1: P(fault) 0.998625, 118 s
+2026-12-15 11:36:26 B_13_1 window 2: P(fault) 0.998345, 118 s
+2026-12-15 11:38:23 B_13_1 window 3: P(fault) 0.995525, 117 s
+2026-12-15 11:40:20 B_13_1 window 4: P(fault) 0.998661, 118 s
+2026-12-15 11:42:18 B_13_1 window 5: P(fault) 0.998992, 118 s
+2026-12-15 11:44:16 B_13_1 window 6: P(fault) 0.999326, 118 s
+2026-12-15 11:46:14 B_13_1 window 7: P(fault) 0.998245, 118 s
+2026-12-15 11:48:13 B_13_1 window 8: P(fault) 0.997577, 118 s
+2026-12-15 11:50:11 B_13_1 window 9: P(fault) 0.998070, 118 s
+2026-12-15 11:50:12 B_13_1: written B_13_1.json, score 0.998152, decision 1, 1062 s
+2026-12-15 11:50:14 CHECK B_13_1 (models/lobo_bearing_13.json; held-out fold model): PASS; 238 checks, worst window 4 mean at 0.0268 of its tolerance; decision 1 (reference 1)
+2026-12-15 11:50:15 B_13_2: copying WAV (320044 bytes) and lobo_bearing_13.json
+2026-12-15 11:54:28 B_13_2 window 1: P(fault) 0.999031, 119 s
+2026-12-15 11:56:27 B_13_2 window 2: P(fault) 0.999135, 119 s
+2026-12-15 11:58:25 B_13_2 window 3: P(fault) 0.999679, 118 s
+2026-12-15 12:00:22 B_13_2 window 4: P(fault) 0.999442, 117 s
+2026-12-15 12:02:20 B_13_2 window 5: P(fault) 0.998468, 118 s
+2026-12-15 12:04:18 B_13_2 window 6: P(fault) 0.999610, 118 s
+2026-12-15 12:06:16 B_13_2 window 7: P(fault) 0.999544, 118 s
+2026-12-15 12:08:14 B_13_2 window 8: P(fault) 0.998750, 118 s
+2026-12-15 12:10:12 B_13_2 window 9: P(fault) 0.999752, 118 s
+2026-12-15 12:10:13 B_13_2: written B_13_2.json, score 0.999268, decision 1, 1064 s
+2026-12-15 12:10:15 CHECK B_13_2 (models/lobo_bearing_13.json; held-out fold model): PASS; 238 checks, worst window 1 mean at 0.0282 of its tolerance; decision 1 (reference 1)
+2026-12-15 12:10:16 B_14_1: copying WAV (320044 bytes) and lobo_bearing_14.json
+2026-12-15 12:14:29 B_14_1 window 1: P(fault) 0.992562, 119 s
+2026-12-15 12:16:27 B_14_1 window 2: P(fault) 0.987276, 118 s
+2026-12-15 12:18:26 B_14_1 window 3: P(fault) 0.990437, 119 s
+2026-12-15 12:20:23 B_14_1 window 4: P(fault) 0.977466, 117 s
+2026-12-15 12:22:21 B_14_1 window 5: P(fault) 0.978661, 118 s
+2026-12-15 12:24:21 B_14_1 window 6: P(fault) 0.995091, 120 s
+2026-12-15 12:26:20 B_14_1 window 7: P(fault) 0.991356, 119 s
+2026-12-15 12:28:18 B_14_1 window 8: P(fault) 0.997478, 117 s
+2026-12-15 12:30:17 B_14_1 window 9: P(fault) 0.993483, 119 s
+2026-12-15 12:30:18 B_14_1: written B_14_1.json, score 0.989312, decision 1, 1068 s
+2026-12-15 12:30:20 CHECK B_14_1 (models/lobo_bearing_14.json; held-out fold model): PASS; 238 checks, worst window 2 mean at 0.0295 of its tolerance; decision 1 (reference 1)
+2026-12-15 12:30:22 B_14_2: copying WAV (320044 bytes) and lobo_bearing_14.json
+2026-12-15 12:34:33 B_14_2 window 1: P(fault) 0.999526, 117 s
+2026-12-15 12:36:32 B_14_2 window 2: P(fault) 0.999182, 119 s
+2026-12-15 12:38:31 B_14_2 window 3: P(fault) 0.998467, 119 s
+2026-12-15 12:40:31 B_14_2 window 4: P(fault) 0.999755, 120 s
+2026-12-15 12:42:30 B_14_2 window 5: P(fault) 0.999755, 119 s
+2026-12-15 12:44:28 B_14_2 window 6: P(fault) 0.999589, 118 s
+2026-12-15 12:46:25 B_14_2 window 7: P(fault) 0.999834, 118 s
+2026-12-15 12:48:24 B_14_2 window 8: P(fault) 0.999334, 119 s
+2026-12-15 12:50:23 B_14_2 window 9: P(fault) 0.999577, 119 s
+2026-12-15 12:50:24 B_14_2: written B_14_2.json, score 0.999446, decision 1, 1068 s
+2026-12-15 12:50:26 CHECK B_14_2 (models/lobo_bearing_14.json; held-out fold model): PASS; 238 checks, worst window 2 rolloff_hz at 0.0267 of its tolerance; decision 1 (reference 1)
+2026-12-15 12:50:28 B_15_1: copying WAV (320044 bytes) and lobo_bearing_15.json
+2026-12-15 12:54:40 B_15_1 window 1: P(fault) 0.974248, 118 s
+2026-12-15 12:56:39 B_15_1 window 2: P(fault) 0.972799, 119 s
+2026-12-15 12:58:39 B_15_1 window 3: P(fault) 0.970073, 120 s
+2026-12-15 13:00:37 B_15_1 window 4: P(fault) 0.968116, 118 s
+2026-12-15 13:02:35 B_15_1 window 5: P(fault) 0.959978, 118 s
+2026-12-15 13:04:35 B_15_1 window 6: P(fault) 0.974924, 120 s
+2026-12-15 13:06:34 B_15_1 window 7: P(fault) 0.969367, 118 s
+2026-12-15 13:08:34 B_15_1 window 8: P(fault) 0.977121, 120 s
+2026-12-15 13:10:33 B_15_1 window 9: P(fault) 0.983017, 119 s
+2026-12-15 13:10:33 B_15_1: written B_15_1.json, score 0.972182, decision 1, 1071 s
+2026-12-15 13:10:35 CHECK B_15_1 (models/lobo_bearing_15.json; held-out fold model): PASS; 238 checks, worst window 8 rolloff_hz at 0.0267 of its tolerance; decision 1 (reference 1)
+2026-12-15 13:10:37 B_15_2: copying WAV (320044 bytes) and lobo_bearing_15.json
+2026-12-15 13:14:50 B_15_2 window 1: P(fault) 0.999676, 118 s
+2026-12-15 13:16:48 B_15_2 window 2: P(fault) 0.999672, 118 s
+2026-12-15 13:18:47 B_15_2 window 3: P(fault) 0.999661, 119 s
+2026-12-15 13:20:47 B_15_2 window 4: P(fault) 0.999683, 120 s
+2026-12-15 13:22:46 B_15_2 window 5: P(fault) 0.999691, 119 s
+2026-12-15 13:24:46 B_15_2 window 6: P(fault) 0.999693, 120 s
+2026-12-15 13:26:44 B_15_2 window 7: P(fault) 0.999601, 118 s
+2026-12-15 13:28:43 B_15_2 window 8: P(fault) 0.999513, 118 s
+2026-12-15 13:30:41 B_15_2 window 9: P(fault) 0.999567, 118 s
+2026-12-15 13:30:42 B_15_2: written B_15_2.json, score 0.999640, decision 1, 1070 s
+2026-12-15 13:30:44 CHECK B_15_2 (models/lobo_bearing_15.json; held-out fold model): PASS; 238 checks, worst window 5 mean at 0.0217 of its tolerance; decision 1 (reference 1)
+2026-12-15 13:30:45 C_16_1: copying WAV (320044 bytes) and lobo_bearing_16.json
+2026-12-15 13:35:00 C_16_1 window 1: P(fault) 1.000000, 120 s
+2026-12-15 13:36:59 C_16_1 window 2: P(fault) 1.000000, 119 s
+2026-12-15 13:38:58 C_16_1 window 3: P(fault) 1.000000, 119 s
+2026-12-15 13:40:57 C_16_1 window 4: P(fault) 1.000000, 118 s
+2026-12-15 13:42:57 C_16_1 window 5: P(fault) 1.000000, 120 s
+2026-12-15 13:44:56 C_16_1 window 6: P(fault) 1.000000, 119 s
+2026-12-15 13:46:54 C_16_1 window 7: P(fault) 1.000000, 118 s
+2026-12-15 13:48:52 C_16_1 window 8: P(fault) 1.000000, 118 s
+2026-12-15 13:50:50 C_16_1 window 9: P(fault) 1.000000, 118 s
+2026-12-15 13:50:51 C_16_1: written C_16_1.json, score 1.000000, decision 1, 1071 s
+2026-12-15 13:50:58 CHECK C_16_1 (models/lobo_bearing_16.json; held-out fold model): PASS; 238 checks, worst window 5 mean at 0.0599 of its tolerance; decision 1 (reference 1)
+2026-12-15 13:50:59 C_16_2: copying WAV (320044 bytes) and lobo_bearing_16.json
+2026-12-15 13:55:13 C_16_2 window 1: P(fault) 0.999999, 118 s
+2026-12-15 13:57:12 C_16_2 window 2: P(fault) 1.000000, 119 s
+2026-12-15 13:59:12 C_16_2 window 3: P(fault) 1.000000, 120 s
+2026-12-15 14:01:11 C_16_2 window 4: P(fault) 1.000000, 118 s
+2026-12-15 14:03:09 C_16_2 window 5: P(fault) 1.000000, 118 s
+2026-12-15 14:05:09 C_16_2 window 6: P(fault) 1.000000, 121 s
+2026-12-15 14:07:09 C_16_2 window 7: P(fault) 1.000000, 119 s
+2026-12-15 14:09:07 C_16_2 window 8: P(fault) 1.000000, 119 s
+2026-12-15 14:11:06 C_16_2 window 9: P(fault) 1.000000, 119 s
+2026-12-15 14:11:07 C_16_2: written C_16_2.json, score 1.000000, decision 1, 1072 s
+2026-12-15 14:11:09 CHECK C_16_2 (models/lobo_bearing_16.json; held-out fold model): PASS; 238 checks, worst window 6 flatness at 0.0375 of its tolerance; decision 1 (reference 1)
+2026-12-15 14:11:11 C_17_1: copying WAV (320044 bytes) and lobo_bearing_17.json
+2026-12-15 14:15:22 C_17_1 window 1: P(fault) 0.999558, 118 s
+2026-12-15 14:17:21 C_17_1 window 2: P(fault) 0.999433, 119 s
+2026-12-15 14:19:20 C_17_1 window 3: P(fault) 0.999331, 118 s
+2026-12-15 14:21:19 C_17_1 window 4: P(fault) 0.999031, 119 s
+2026-12-15 14:23:17 C_17_1 window 5: P(fault) 0.999355, 118 s
+2026-12-15 14:25:15 C_17_1 window 6: P(fault) 0.999201, 118 s
+2026-12-15 14:27:16 C_17_1 window 7: P(fault) 0.998952, 120 s
+2026-12-15 14:29:15 C_17_1 window 8: P(fault) 0.999224, 119 s
+2026-12-15 14:31:14 C_17_1 window 9: P(fault) 0.999271, 119 s
+2026-12-15 14:31:14 C_17_1: written C_17_1.json, score 0.999262, decision 1, 1070 s
+2026-12-15 14:31:16 CHECK C_17_1 (models/lobo_bearing_17.json; held-out fold model): PASS; 238 checks, worst window 9 spectral_slope at 0.0587 of its tolerance; decision 1 (reference 1)
+2026-12-15 14:31:18 C_17_2: copying WAV (320044 bytes) and lobo_bearing_17.json
+2026-12-15 14:35:30 C_17_2 window 1: P(fault) 1.000000, 119 s
+2026-12-15 14:37:29 C_17_2 window 2: P(fault) 1.000000, 119 s
+2026-12-15 14:39:29 C_17_2 window 3: P(fault) 1.000000, 120 s
+2026-12-15 14:41:27 C_17_2 window 4: P(fault) 1.000000, 119 s
+2026-12-15 14:43:26 C_17_2 window 5: P(fault) 1.000000, 119 s
+2026-12-15 14:45:26 C_17_2 window 6: P(fault) 1.000000, 119 s
+2026-12-15 14:47:24 C_17_2 window 7: P(fault) 1.000000, 119 s
+2026-12-15 14:49:23 C_17_2 window 8: P(fault) 1.000000, 119 s
+2026-12-15 14:51:24 C_17_2 window 9: P(fault) 1.000000, 120 s
+2026-12-15 14:51:24 C_17_2: written C_17_2.json, score 1.000000, decision 1, 1073 s
+2026-12-15 14:51:26 CHECK C_17_2 (models/lobo_bearing_17.json; held-out fold model): PASS; 238 checks, worst window 4 mean at 0.0842 of its tolerance; decision 1 (reference 1)
+2026-12-15 14:51:26 finished this run: 20 recordings written, 25 without a result file
+2026-12-15 14:54:52 to do: 25 recordings
+2026-12-15 14:54:54 C_18_1: copying WAV (320044 bytes) and lobo_bearing_18.json
+2026-12-15 14:59:07 C_18_1 window 1: P(fault) 0.999960, 119 s
+2026-12-15 15:01:06 C_18_1 window 2: P(fault) 0.999971, 119 s
+2026-12-15 15:03:04 C_18_1 window 3: P(fault) 0.999982, 118 s
+2026-12-15 15:05:04 C_18_1 window 4: P(fault) 0.999980, 119 s
+2026-12-15 15:07:02 C_18_1 window 5: P(fault) 0.999973, 118 s
+2026-12-15 15:09:00 C_18_1 window 6: P(fault) 0.999980, 119 s
+2026-12-15 15:10:59 C_18_1 window 7: P(fault) 0.999982, 119 s
+2026-12-15 15:12:58 C_18_1 window 8: P(fault) 0.999962, 119 s
+2026-12-15 15:14:57 C_18_1 window 9: P(fault) 0.999951, 119 s
+2026-12-15 15:14:57 C_18_1: written C_18_1.json, score 0.999971, decision 1, 1069 s
+2026-12-15 15:15:00 CHECK C_18_1 (models/lobo_bearing_18.json; held-out fold model): PASS; 238 checks, worst window 2 mean at 0.0401 of its tolerance; decision 1 (reference 1)
+2026-12-15 15:15:02 C_18_2: copying WAV (320044 bytes) and lobo_bearing_18.json
+2026-12-15 15:19:15 C_18_2 window 1: P(fault) 0.999996, 118 s
+2026-12-15 15:21:14 C_18_2 window 2: P(fault) 0.999997, 119 s
+2026-12-15 15:23:13 C_18_2 window 3: P(fault) 0.999993, 119 s
+2026-12-15 15:25:12 C_18_2 window 4: P(fault) 0.999991, 119 s
+2026-12-15 15:27:11 C_18_2 window 5: P(fault) 0.999992, 119 s
+2026-12-15 15:29:11 C_18_2 window 6: P(fault) 0.999991, 121 s
+2026-12-15 15:31:10 C_18_2 window 7: P(fault) 0.999993, 119 s
+2026-12-15 15:33:11 C_18_2 window 8: P(fault) 0.999998, 121 s
+2026-12-15 15:35:10 C_18_2 window 9: P(fault) 0.999995, 120 s
+2026-12-15 15:35:11 C_18_2: written C_18_2.json, score 0.999994, decision 1, 1073 s
+2026-12-15 15:35:13 CHECK C_18_2 (models/lobo_bearing_18.json; held-out fold model): PASS; 238 checks, worst window 5 mean at 0.0392 of its tolerance; decision 1 (reference 1)
+2026-12-15 15:35:15 C_19_1: copying WAV (320044 bytes) and lobo_bearing_19.json
+2026-12-15 15:39:28 C_19_1 window 1: P(fault) 0.999447, 119 s
+2026-12-15 15:41:26 C_19_1 window 2: P(fault) 0.999616, 118 s
+2026-12-15 15:43:25 C_19_1 window 3: P(fault) 0.999432, 120 s
+2026-12-15 15:45:24 C_19_1 window 4: P(fault) 0.999380, 119 s
+2026-12-15 15:47:22 C_19_1 window 5: P(fault) 0.998668, 118 s
+2026-12-15 15:49:21 C_19_1 window 6: P(fault) 0.996710, 119 s
+2026-12-15 15:51:20 C_19_1 window 7: P(fault) 0.997542, 119 s
+2026-12-15 15:53:19 C_19_1 window 8: P(fault) 0.996999, 119 s
+2026-12-15 15:55:19 C_19_1 window 9: P(fault) 0.997742, 119 s
+2026-12-15 15:55:19 C_19_1: written C_19_1.json, score 0.998393, decision 1, 1071 s
+2026-12-15 15:55:22 CHECK C_19_1 (models/lobo_bearing_19.json; held-out fold model): PASS; 238 checks, worst window 7 mean at 0.0293 of its tolerance; decision 1 (reference 1)
+2026-12-15 15:55:24 C_20_1: copying WAV (320044 bytes) and lobo_bearing_20.json
+2026-12-15 15:59:42 C_20_1 window 1: P(fault) 0.993392, 118 s
+2026-12-15 16:01:39 C_20_1 window 2: P(fault) 0.994328, 117 s
+2026-12-15 16:03:37 C_20_1 window 3: P(fault) 0.994745, 118 s
+2026-12-15 16:05:37 C_20_1 window 4: P(fault) 0.989706, 120 s
+2026-12-15 16:07:35 C_20_1 window 5: P(fault) 0.989965, 118 s
+2026-12-15 16:09:33 C_20_1 window 6: P(fault) 0.988781, 118 s
+2026-12-15 16:11:33 C_20_1 window 7: P(fault) 0.992676, 120 s
+2026-12-15 16:13:32 C_20_1 window 8: P(fault) 0.993451, 120 s
+2026-12-15 16:15:29 C_20_1 window 9: P(fault) 0.991151, 117 s
+2026-12-15 16:15:30 C_20_1: written C_20_1.json, score 0.992022, decision 1, 1066 s
+2026-12-15 16:15:32 CHECK C_20_1 (models/lobo_bearing_20.json; held-out fold model): PASS; 238 checks, worst window 8 zero_crossing_rate at 0.0124 of its tolerance; decision 1 (reference 1)
+2026-12-15 16:15:33 C_20_2: copying WAV (320044 bytes) and lobo_bearing_20.json
+2026-12-15 16:19:45 C_20_2 window 1: P(fault) 0.999531, 119 s
+2026-12-15 16:21:44 C_20_2 window 2: P(fault) 0.998926, 119 s
+2026-12-15 16:23:42 C_20_2 window 3: P(fault) 0.999483, 119 s
+2026-12-15 16:25:40 C_20_2 window 4: P(fault) 0.999307, 117 s
+2026-12-15 16:27:37 C_20_2 window 5: P(fault) 0.999540, 118 s
+2026-12-15 16:29:35 C_20_2 window 6: P(fault) 0.999714, 118 s
+2026-12-15 16:31:33 C_20_2 window 7: P(fault) 0.999472, 118 s
+2026-12-15 16:33:31 C_20_2 window 8: P(fault) 0.999369, 118 s
+2026-12-15 16:35:31 C_20_2 window 9: P(fault) 0.999008, 120 s
+2026-12-15 16:35:32 C_20_2: written C_20_2.json, score 0.999372, decision 1, 1065 s
+2026-12-15 16:35:38 CHECK C_20_2 (models/lobo_bearing_20.json; held-out fold model): PASS; 238 checks, worst window 2 mean at 0.0525 of its tolerance; decision 1 (reference 1)
+2026-12-15 16:35:39 I_1_1: copying WAV (320044 bytes) and lobo_bearing_01.json
+2026-12-15 16:39:52 I_1_1 window 1: P(fault) 0.999064, 119 s
+2026-12-15 16:41:49 I_1_1 window 2: P(fault) 0.999201, 117 s
+2026-12-15 16:43:49 I_1_1 window 3: P(fault) 0.999231, 120 s
+2026-12-15 16:45:46 I_1_1 window 4: P(fault) 0.999314, 118 s
+2026-12-15 16:47:45 I_1_1 window 5: P(fault) 0.999447, 118 s
+2026-12-15 16:49:43 I_1_1 window 6: P(fault) 0.999589, 118 s
+2026-12-15 16:51:42 I_1_1 window 7: P(fault) 0.999467, 120 s
+2026-12-15 16:53:41 I_1_1 window 8: P(fault) 0.999081, 119 s
+2026-12-15 16:55:41 I_1_1 window 9: P(fault) 0.999382, 120 s
+2026-12-15 16:55:41 I_1_1: written I_1_1.json, score 0.999308, decision 1, 1069 s
+2026-12-15 16:55:43 CHECK I_1_1 (models/lobo_bearing_01.json; held-out fold model): PASS; 238 checks, worst window 6 mean at 0.028 of its tolerance; decision 1 (reference 1)
+2026-12-15 16:55:44 I_1_2: copying WAV (320044 bytes) and lobo_bearing_01.json
+2026-12-15 16:59:58 I_1_2 window 1: P(fault) 0.989404, 118 s
+2026-12-15 17:01:56 I_1_2 window 2: P(fault) 0.989187, 118 s
+2026-12-15 17:03:56 I_1_2 window 3: P(fault) 0.994164, 120 s
+2026-12-15 17:05:53 I_1_2 window 4: P(fault) 0.986149, 117 s
+2026-12-15 17:07:52 I_1_2 window 5: P(fault) 0.984072, 118 s
+2026-12-15 17:09:50 I_1_2 window 6: P(fault) 0.987769, 118 s
+2026-12-15 17:11:48 I_1_2 window 7: P(fault) 0.993321, 118 s
+2026-12-15 17:13:45 I_1_2 window 8: P(fault) 0.989764, 117 s
+2026-12-15 17:15:45 I_1_2 window 9: P(fault) 0.988521, 120 s
+2026-12-15 17:15:45 I_1_2: written I_1_2.json, score 0.989150, decision 1, 1065 s
+2026-12-15 17:15:47 CHECK I_1_2 (models/lobo_bearing_01.json; held-out fold model): PASS; 238 checks, worst window 7 max_abs at 0.0224 of its tolerance; decision 1 (reference 1)
+2026-12-15 17:15:48 I_2_1: copying WAV (320044 bytes) and lobo_bearing_02.json
+2026-12-15 17:20:02 I_2_1 window 1: P(fault) 0.999980, 118 s
+2026-12-15 17:22:00 I_2_1 window 2: P(fault) 0.999979, 118 s
+2026-12-15 17:23:59 I_2_1 window 3: P(fault) 0.999980, 119 s
+2026-12-15 17:25:58 I_2_1 window 4: P(fault) 0.999978, 119 s
+2026-12-15 17:27:56 I_2_1 window 5: P(fault) 0.999985, 118 s
+2026-12-15 17:29:54 I_2_1 window 6: P(fault) 0.999985, 118 s
+2026-12-15 17:31:53 I_2_1 window 7: P(fault) 0.999977, 119 s
+2026-12-15 17:33:53 I_2_1 window 8: P(fault) 0.999972, 120 s
+2026-12-15 17:35:51 I_2_1 window 9: P(fault) 0.999988, 118 s
+2026-12-15 17:35:52 I_2_1: written I_2_1.json, score 0.999980, decision 1, 1068 s
+2026-12-15 17:35:54 CHECK I_2_1 (models/lobo_bearing_02.json; held-out fold model): PASS; 238 checks, worst window 7 flatness at 0.0523 of its tolerance; decision 1 (reference 1)
+2026-12-15 17:35:55 I_2_2: copying WAV (320044 bytes) and lobo_bearing_02.json
+2026-12-15 17:40:10 I_2_2 window 1: P(fault) 0.997389, 120 s
+2026-12-15 17:42:09 I_2_2 window 2: P(fault) 0.998434, 119 s
+2026-12-15 17:44:07 I_2_2 window 3: P(fault) 0.996032, 118 s
+2026-12-15 17:46:05 I_2_2 window 4: P(fault) 0.996976, 117 s
+2026-12-15 17:48:03 I_2_2 window 5: P(fault) 0.996741, 119 s
+2026-12-15 17:50:02 I_2_2 window 6: P(fault) 0.997670, 119 s
+2026-12-15 17:52:01 I_2_2 window 7: P(fault) 0.998185, 119 s
+2026-12-15 17:54:01 I_2_2 window 8: P(fault) 0.996874, 120 s
+2026-12-15 17:56:01 I_2_2 window 9: P(fault) 0.997274, 120 s
+2026-12-15 17:56:02 I_2_2: written I_2_2.json, score 0.997286, decision 1, 1072 s
+2026-12-15 17:56:03 CHECK I_2_2 (models/lobo_bearing_02.json; held-out fold model): PASS; 238 checks, worst window 2 mean at 0.0438 of its tolerance; decision 1 (reference 1)
+2026-12-15 17:56:05 I_3_1: copying WAV (320044 bytes) and lobo_bearing_03.json
+2026-12-15 18:00:18 I_3_1 window 1: P(fault) 0.999483, 120 s
+2026-12-15 18:02:17 I_3_1 window 2: P(fault) 0.999115, 119 s
+2026-12-15 18:04:16 I_3_1 window 3: P(fault) 0.999384, 119 s
+2026-12-15 18:06:14 I_3_1 window 4: P(fault) 0.999436, 118 s
+2026-12-15 18:08:14 I_3_1 window 5: P(fault) 0.998610, 120 s
+2026-12-15 18:10:14 I_3_1 window 6: P(fault) 0.999578, 120 s
+2026-12-15 18:12:13 I_3_1 window 7: P(fault) 0.998703, 118 s
+2026-12-15 18:14:11 I_3_1 window 8: P(fault) 0.999494, 118 s
+2026-12-15 18:16:09 I_3_1 window 9: P(fault) 0.999136, 118 s
+2026-12-15 18:16:10 I_3_1: written I_3_1.json, score 0.999215, decision 1, 1072 s
+2026-12-15 18:16:11 CHECK I_3_1 (models/lobo_bearing_03.json; held-out fold model): PASS; 238 checks, worst window 7 mean at 0.0467 of its tolerance; decision 1 (reference 1)
+2026-12-15 18:16:13 I_3_2: copying WAV (320044 bytes) and lobo_bearing_03.json
+2026-12-15 18:20:25 I_3_2 window 1: P(fault) 0.997179, 118 s
+2026-12-15 18:22:24 I_3_2 window 2: P(fault) 0.995542, 119 s
+2026-12-15 18:24:21 I_3_2 window 3: P(fault) 0.997991, 118 s
+2026-12-15 18:26:22 I_3_2 window 4: P(fault) 0.995389, 120 s
+2026-12-15 18:28:21 I_3_2 window 5: P(fault) 0.996565, 119 s
+2026-12-15 18:30:19 I_3_2 window 6: P(fault) 0.998964, 119 s
+2026-12-15 18:32:17 I_3_2 window 7: P(fault) 0.997962, 118 s
+2026-12-15 18:34:16 I_3_2 window 8: P(fault) 0.999027, 119 s
+2026-12-15 18:36:13 I_3_2 window 9: P(fault) 0.997229, 117 s
+2026-12-15 18:36:14 I_3_2: written I_3_2.json, score 0.997317, decision 1, 1067 s
+2026-12-15 18:36:16 CHECK I_3_2 (models/lobo_bearing_03.json; held-out fold model): PASS; 238 checks, worst window 8 mean at 0.0528 of its tolerance; decision 1 (reference 1)
+2026-12-15 18:36:17 I_4_1: copying WAV (320044 bytes) and lobo_bearing_04.json
+2026-12-15 18:40:31 I_4_1 window 1: P(fault) 0.999987, 119 s
+2026-12-15 18:42:30 I_4_1 window 2: P(fault) 0.999989, 119 s
+2026-12-15 18:44:29 I_4_1 window 3: P(fault) 0.999992, 119 s
+2026-12-15 18:46:27 I_4_1 window 4: P(fault) 0.999993, 118 s
+2026-12-15 18:48:26 I_4_1 window 5: P(fault) 0.999992, 119 s
+2026-12-15 18:50:25 I_4_1 window 6: P(fault) 0.999993, 119 s
+2026-12-15 18:52:24 I_4_1 window 7: P(fault) 0.999990, 119 s
+2026-12-15 18:54:22 I_4_1 window 8: P(fault) 0.999990, 118 s
+2026-12-15 18:56:19 I_4_1 window 9: P(fault) 0.999985, 118 s
+2026-12-15 18:56:20 I_4_1: written I_4_1.json, score 0.999990, decision 1, 1067 s
+2026-12-15 18:56:22 CHECK I_4_1 (models/lobo_bearing_04.json; held-out fold model): PASS; 238 checks, worst window 8 flatness at 0.0566 of its tolerance; decision 1 (reference 1)
+2026-12-15 18:56:23 I_4_2: copying WAV (320044 bytes) and lobo_bearing_04.json
+2026-12-15 19:00:38 I_4_2 window 1: P(fault) 0.999972, 118 s
+2026-12-15 19:02:38 I_4_2 window 2: P(fault) 0.999967, 120 s
+2026-12-15 19:04:38 I_4_2 window 3: P(fault) 0.999957, 120 s
+2026-12-15 19:06:37 I_4_2 window 4: P(fault) 0.999929, 119 s
+2026-12-15 19:08:38 I_4_2 window 5: P(fault) 0.999929, 120 s
+2026-12-15 19:10:36 I_4_2 window 6: P(fault) 0.999935, 119 s
+2026-12-15 19:12:35 I_4_2 window 7: P(fault) 0.999911, 119 s
+2026-12-15 19:14:34 I_4_2 window 8: P(fault) 0.999933, 119 s
+2026-12-15 19:16:32 I_4_2 window 9: P(fault) 0.999899, 118 s
+2026-12-15 19:16:32 I_4_2: written I_4_2.json, score 0.999937, decision 1, 1073 s
+2026-12-15 19:16:34 CHECK I_4_2 (models/lobo_bearing_04.json; held-out fold model): PASS; 238 checks, worst window 2 flatness at 0.0418 of its tolerance; decision 1 (reference 1)
+2026-12-15 19:16:36 I_5_1: copying WAV (320044 bytes) and lobo_bearing_05.json
+2026-12-15 19:20:50 I_5_1 window 1: P(fault) 0.999984, 119 s
+2026-12-15 19:22:48 I_5_1 window 2: P(fault) 0.999985, 119 s
+2026-12-15 19:24:47 I_5_1 window 3: P(fault) 0.999986, 118 s
+2026-12-15 19:26:46 I_5_1 window 4: P(fault) 0.999985, 119 s
+2026-12-15 19:28:44 I_5_1 window 5: P(fault) 0.999978, 118 s
+2026-12-15 19:30:42 I_5_1 window 6: P(fault) 0.999987, 118 s
+2026-12-15 19:32:42 I_5_1 window 7: P(fault) 0.999985, 120 s
+2026-12-15 19:34:41 I_5_1 window 8: P(fault) 0.999984, 119 s
+2026-12-15 19:36:42 I_5_1 window 9: P(fault) 0.999982, 120 s
+2026-12-15 19:36:42 I_5_1: written I_5_1.json, score 0.999984, decision 1, 1072 s
+2026-12-15 19:36:44 CHECK I_5_1 (models/lobo_bearing_05.json; held-out fold model): PASS; 238 checks, worst window 2 mean at 0.0556 of its tolerance; decision 1 (reference 1)
+2026-12-15 19:36:46 I_5_2: copying WAV (320044 bytes) and lobo_bearing_05.json
+2026-12-15 19:41:01 I_5_2 window 1: P(fault) 0.999989, 119 s
+2026-12-15 19:43:00 I_5_2 window 2: P(fault) 0.999992, 119 s
+2026-12-15 19:45:00 I_5_2 window 3: P(fault) 0.999992, 120 s
+2026-12-15 19:46:59 I_5_2 window 4: P(fault) 0.999991, 119 s
+2026-12-15 19:48:58 I_5_2 window 5: P(fault) 0.999990, 119 s
+2026-12-15 19:50:56 I_5_2 window 6: P(fault) 0.999990, 119 s
+2026-12-15 19:52:56 I_5_2 window 7: P(fault) 0.999991, 119 s
+2026-12-15 19:54:54 I_5_2 window 8: P(fault) 0.999994, 118 s
+2026-12-15 19:56:55 I_5_2 window 9: P(fault) 0.999994, 120 s
+2026-12-15 19:56:55 I_5_2: written I_5_2.json, score 0.999991, decision 1, 1073 s
+2026-12-15 19:56:57 CHECK I_5_2 (models/lobo_bearing_05.json; held-out fold model): PASS; 238 checks, worst window 9 mean at 0.0484 of its tolerance; decision 1 (reference 1)
+2026-12-15 19:56:59 O_10_1: copying WAV (320044 bytes) and lobo_bearing_10.json
+2026-12-15 20:01:13 O_10_1 window 1: P(fault) 0.900869, 119 s
+2026-12-15 20:03:12 O_10_1 window 2: P(fault) 0.999998, 119 s
+2026-12-15 20:05:13 O_10_1 window 3: P(fault) 0.999998, 121 s
+2026-12-15 20:07:11 O_10_1 window 4: P(fault) 0.955850, 118 s
+2026-12-15 20:09:09 O_10_1 window 5: P(fault) 0.969580, 118 s
+2026-12-15 20:11:08 O_10_1 window 6: P(fault) 0.968276, 119 s
+2026-12-15 20:13:07 O_10_1 window 7: P(fault) 0.973182, 119 s
+2026-12-15 20:15:06 O_10_1 window 8: P(fault) 0.987655, 119 s
+2026-12-15 20:17:04 O_10_1 window 9: P(fault) 0.982557, 119 s
+2026-12-15 20:17:05 O_10_1: written O_10_1.json, score 0.970885, decision 1, 1071 s
+2026-12-15 20:17:07 CHECK O_10_1 (models/lobo_bearing_10.json; held-out fold model): PASS; 238 checks, worst window 5 flatness at 0.0379 of its tolerance; decision 1 (reference 1)
+2026-12-15 20:17:09 O_10_2: copying WAV (320044 bytes) and lobo_bearing_10.json
+2026-12-15 20:21:24 O_10_2 window 1: P(fault) 0.922773, 119 s
+2026-12-15 20:23:22 O_10_2 window 2: P(fault) 0.960076, 118 s
+2026-12-15 20:25:22 O_10_2 window 3: P(fault) 0.924127, 119 s
+2026-12-15 20:27:20 O_10_2 window 4: P(fault) 0.955970, 119 s
+2026-12-15 20:29:21 O_10_2 window 5: P(fault) 0.960184, 120 s
+2026-12-15 20:31:20 O_10_2 window 6: P(fault) 0.962286, 119 s
+2026-12-15 20:33:19 O_10_2 window 7: P(fault) 0.963120, 119 s
+2026-12-15 20:35:19 O_10_2 window 8: P(fault) 0.944610, 120 s
+2026-12-15 20:37:17 O_10_2 window 9: P(fault) 0.983739, 119 s
+2026-12-15 20:37:18 O_10_2: written O_10_2.json, score 0.952987, decision 1, 1073 s
+2026-12-15 20:37:20 CHECK O_10_2 (models/lobo_bearing_10.json; held-out fold model): PASS; 238 checks, worst recording score at 0.0421 of its tolerance; decision 1 (reference 1)
+2026-12-15 20:37:22 O_6_1: copying WAV (320044 bytes) and lobo_bearing_06.json
+2026-12-15 20:41:35 O_6_1 window 1: P(fault) 0.999698, 118 s
+2026-12-15 20:43:34 O_6_1 window 2: P(fault) 0.999730, 119 s
+2026-12-15 20:45:33 O_6_1 window 3: P(fault) 0.999748, 119 s
+2026-12-15 20:47:33 O_6_1 window 4: P(fault) 0.999727, 120 s
+2026-12-15 20:49:31 O_6_1 window 5: P(fault) 0.999730, 118 s
+2026-12-15 20:51:29 O_6_1 window 6: P(fault) 0.999617, 118 s
+2026-12-15 20:53:27 O_6_1 window 7: P(fault) 0.999634, 119 s
+2026-12-15 20:55:26 O_6_1 window 8: P(fault) 0.999482, 119 s
+2026-12-15 20:57:25 O_6_1 window 9: P(fault) 0.999758, 119 s
+2026-12-15 20:57:31 O_6_1: written O_6_1.json, score 0.999681, decision 1, 1074 s
+2026-12-15 20:57:32 CHECK O_6_1 (models/lobo_bearing_06.json; held-out fold model): PASS; 238 checks, worst window 8 peak_to_peak at 0.0327 of its tolerance; decision 1 (reference 1)
+2026-12-15 20:57:33 O_6_2: copying WAV (320044 bytes) and lobo_bearing_06.json
+2026-12-15 21:01:45 O_6_2 window 1: P(fault) 0.999814, 117 s
+2026-12-15 21:03:42 O_6_2 window 2: P(fault) 0.999838, 118 s
+2026-12-15 21:05:40 O_6_2 window 3: P(fault) 0.999817, 118 s
+2026-12-15 21:07:38 O_6_2 window 4: P(fault) 0.999817, 118 s
+2026-12-15 21:09:36 O_6_2 window 5: P(fault) 0.999836, 118 s
+2026-12-15 21:11:33 O_6_2 window 6: P(fault) 0.999867, 117 s
+2026-12-15 21:13:33 O_6_2 window 7: P(fault) 0.999837, 120 s
+2026-12-15 21:15:32 O_6_2 window 8: P(fault) 0.999781, 120 s
+2026-12-15 21:17:31 O_6_2 window 9: P(fault) 0.999831, 119 s
+2026-12-15 21:17:32 O_6_2: written O_6_2.json, score 0.999826, decision 1, 1064 s
+2026-12-15 21:17:33 CHECK O_6_2 (models/lobo_bearing_06.json; held-out fold model): PASS; 238 checks, worst window 8 zero_crossing_rate at 0.0124 of its tolerance; decision 1 (reference 1)
+2026-12-15 21:17:34 O_7_1: copying WAV (320044 bytes) and lobo_bearing_07.json
+2026-12-15 21:21:46 O_7_1 window 1: P(fault) 0.999465, 118 s
+2026-12-15 21:23:45 O_7_1 window 2: P(fault) 0.999365, 119 s
+2026-12-15 21:25:43 O_7_1 window 3: P(fault) 0.999370, 119 s
+2026-12-15 21:27:42 O_7_1 window 4: P(fault) 0.999412, 119 s
+2026-12-15 21:29:40 O_7_1 window 5: P(fault) 0.999423, 118 s
+2026-12-15 21:31:39 O_7_1 window 6: P(fault) 0.999445, 120 s
+2026-12-15 21:33:37 O_7_1 window 7: P(fault) 0.999553, 118 s
+2026-12-15 21:35:35 O_7_1 window 8: P(fault) 0.999610, 118 s
+2026-12-15 21:37:33 O_7_1 window 9: P(fault) 0.999543, 118 s
+2026-12-15 21:37:34 O_7_1: written O_7_1.json, score 0.999465, decision 1, 1066 s
+2026-12-15 21:37:36 CHECK O_7_1 (models/lobo_bearing_07.json; held-out fold model): PASS; 238 checks, worst window 9 spectral_slope at 0.0428 of its tolerance; decision 1 (reference 1)
+2026-12-15 21:37:37 O_7_2: copying WAV (320044 bytes) and lobo_bearing_07.json
+2026-12-15 21:41:50 O_7_2 window 1: P(fault) 0.999707, 119 s
+2026-12-15 21:43:49 O_7_2 window 2: P(fault) 0.999669, 119 s
+2026-12-15 21:45:47 O_7_2 window 3: P(fault) 0.999677, 117 s
+2026-12-15 21:47:45 O_7_2 window 4: P(fault) 0.999671, 119 s
+2026-12-15 21:49:43 O_7_2 window 5: P(fault) 0.999687, 118 s
+2026-12-15 21:51:41 O_7_2 window 6: P(fault) 0.999732, 117 s
+2026-12-15 21:53:40 O_7_2 window 7: P(fault) 0.999775, 120 s
+2026-12-15 21:55:39 O_7_2 window 8: P(fault) 0.999749, 119 s
+2026-12-15 21:57:37 O_7_2 window 9: P(fault) 0.999678, 118 s
+2026-12-15 21:57:38 O_7_2: written O_7_2.json, score 0.999705, decision 1, 1066 s
+2026-12-15 21:57:39 CHECK O_7_2 (models/lobo_bearing_07.json; held-out fold model): PASS; 238 checks, worst window 1 flatness at 0.0448 of its tolerance; decision 1 (reference 1)
+2026-12-15 21:57:40 O_8_1: copying WAV (320044 bytes) and lobo_bearing_08.json
+2026-12-15 22:01:52 O_8_1 window 1: P(fault) 0.616541, 119 s
+2026-12-15 22:03:51 O_8_1 window 2: P(fault) 0.805027, 118 s
+2026-12-15 22:05:49 O_8_1 window 3: P(fault) 0.516728, 118 s
+2026-12-15 22:07:47 O_8_1 window 4: P(fault) 0.635943, 118 s
+2026-12-15 22:09:45 O_8_1 window 5: P(fault) 0.752564, 118 s
+2026-12-15 22:11:43 O_8_1 window 6: P(fault) 0.838262, 119 s
+2026-12-15 22:13:42 O_8_1 window 7: P(fault) 0.797572, 119 s
+2026-12-15 22:15:41 O_8_1 window 8: P(fault) 0.757438, 119 s
+2026-12-15 22:17:39 O_8_1 window 9: P(fault) 0.561535, 118 s
+2026-12-15 22:17:39 O_8_1: written O_8_1.json, score 0.697957, decision 1, 1066 s
+2026-12-15 22:17:41 CHECK O_8_1 (models/lobo_bearing_08.json; held-out fold model): PASS; 238 checks, worst recording score at 0.259 of its tolerance; decision 1 (reference 1)
+2026-12-15 22:17:42 O_8_2: copying WAV (320044 bytes) and lobo_bearing_08.json
+2026-12-15 22:21:56 O_8_2 window 1: P(fault) 0.996900, 118 s
+2026-12-15 22:23:56 O_8_2 window 2: P(fault) 0.994531, 120 s
+2026-12-15 22:25:54 O_8_2 window 3: P(fault) 0.993778, 119 s
+2026-12-15 22:27:54 O_8_2 window 4: P(fault) 0.991505, 120 s
+2026-12-15 22:29:54 O_8_2 window 5: P(fault) 0.997815, 120 s
+2026-12-15 22:31:53 O_8_2 window 6: P(fault) 0.994852, 119 s
+2026-12-15 22:33:51 O_8_2 window 7: P(fault) 0.995965, 118 s
+2026-12-15 22:35:50 O_8_2 window 8: P(fault) 0.996061, 119 s
+2026-12-15 22:37:50 O_8_2 window 9: P(fault) 0.997977, 120 s
+2026-12-15 22:37:51 O_8_2: written O_8_2.json, score 0.995487, decision 1, 1073 s
+2026-12-15 22:37:52 CHECK O_8_2 (models/lobo_bearing_08.json; held-out fold model): PASS; 238 checks, worst window 4 mean at 0.0368 of its tolerance; decision 1 (reference 1)
+2026-12-15 22:37:54 O_9_1: copying WAV (320044 bytes) and lobo_bearing_09.json
+2026-12-15 22:42:07 O_9_1 window 1: P(fault) 0.919911, 118 s
+2026-12-15 22:44:05 O_9_1 window 2: P(fault) 0.917939, 118 s
+2026-12-15 22:46:03 O_9_1 window 3: P(fault) 0.904321, 119 s
+2026-12-15 22:48:02 O_9_1 window 4: P(fault) 0.905355, 119 s
+2026-12-15 22:50:00 O_9_1 window 5: P(fault) 0.912438, 118 s
+2026-12-15 22:51:58 O_9_1 window 6: P(fault) 0.904574, 118 s
+2026-12-15 22:53:56 O_9_1 window 7: P(fault) 0.897903, 118 s
+2026-12-15 22:55:54 O_9_1 window 8: P(fault) 0.914629, 118 s
+2026-12-15 22:57:52 O_9_1 window 9: P(fault) 0.900741, 118 s
+2026-12-15 22:57:53 O_9_1: written O_9_1.json, score 0.908646, decision 1, 1064 s
+2026-12-15 22:57:55 CHECK O_9_1 (models/lobo_bearing_09.json; held-out fold model): PASS; 238 checks, worst recording score at 0.0764 of its tolerance; decision 1 (reference 1)
+2026-12-15 22:57:56 O_9_2: copying WAV (320044 bytes) and lobo_bearing_09.json
+2026-12-15 23:02:10 O_9_2 window 1: P(fault) 0.607785, 119 s
+2026-12-15 23:04:08 O_9_2 window 2: P(fault) 0.701986, 118 s
+2026-12-15 23:06:07 O_9_2 window 3: P(fault) 0.725140, 119 s
+2026-12-15 23:08:06 O_9_2 window 4: P(fault) 0.725567, 119 s
+2026-12-15 23:10:05 O_9_2 window 5: P(fault) 0.742930, 119 s
+2026-12-15 23:12:04 O_9_2 window 6: P(fault) 0.693516, 119 s
+2026-12-15 23:14:02 O_9_2 window 7: P(fault) 0.613961, 118 s
+2026-12-15 23:16:01 O_9_2 window 8: P(fault) 0.559604, 119 s
+2026-12-15 23:17:59 O_9_2 window 9: P(fault) 0.517809, 118 s
+2026-12-15 23:18:00 O_9_2: written O_9_2.json, score 0.654255, decision 1, 1068 s
+2026-12-15 23:18:02 CHECK O_9_2 (models/lobo_bearing_09.json; held-out fold model): PASS; 238 checks, worst recording score at 0.261 of its tolerance; decision 1 (reference 1)
+2026-12-15 23:18:02 finished this run: 25 recordings written, 0 without a result file
