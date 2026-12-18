@@ -8,7 +8,7 @@ Can a microphone and a small microcontroller tell a healthy rolling bearing from
 - **What you need to check it:** the original data split and run records, and a package that reproduces the thesis's two headline results (A8 GMM and A16 MLP) exactly and rebuilds 84 of the 86 ablation pipelines to their archived confusion counts.
 - **Stricter follow-up evaluations (2026, not part of the thesis):** every ablation pipeline re-tested on bearings unseen in training. Choosing among them without seeing the test bearing (nested selection) reaches 0.950 balanced accuracy, against 0.762 for logistic regression on RMS and kurtosis.
 
-**On the device:** the model arithmetic is verified on a PC, but the board computed different features from the ones the model was trained on, so on-device accuracy has not been measured ([details](#on-the-esp32-m5stack-core2)). For the next board, a [decision contract](docs/DECISION_CONTRACT.md) now fixes every step from audio samples to the decision, with golden outputs and tolerances.
+**On the device:** the 2025 thesis prototype (M5Stack Core2) was never validated on the device: the board computed different features from the ones the model was trained on, so its accuracy was not measured ([details](#on-the-esp32-m5stack-core2)). In the 2026 follow-up (AI-assisted), a [decision contract](docs/DECISION_CONTRACT.md) fixed every step from audio samples to the decision, and the A5 pipeline was then run on an ESP32-DevKitC-VE in MicroPython: for all 60 recordings the board computes the features and the model probability and matches the frozen reference within the contract tolerances, so 58 of 60 recordings are classified correctly, the PC result reproduced (not a new accuracy estimate). One window takes about 118 s, so it is not real-time, and the board reads WAV files (no microphone). Details and limits: [board/README.md](board/README.md).
 
 ## Quick demo
 
@@ -72,10 +72,10 @@ Details: [all 86 pipelines, nested selection and robustness checks](results/abla
 | On-device feature extraction | **Doesn't match the model.** The device computes 25 short-frame band energies; the model expects 25 window statistics. On-device accuracy has not been measured ([device notes](records/device/REPORT_DevicePhase.md)). |
 | Timing (WAV from flash) | About 64 ms per prediction call, including reloading the model JSON every time; about 11.2 s per feature frame, because a pure-Python DFT was used. |
 
-**Next:** one verified audio-to-decision path on an ESP32-DevKitC-VE.
+**Status (16 Dec 2026): the verified audio-to-decision path on an ESP32-DevKitC-VE exists** (2026 follow-up, details and limits in [board/README.md](board/README.md)).
 1. **Done (18 Oct 2026):** the [decision contract](docs/DECISION_CONTRACT.md) and its frozen reference in [`reference/a5/`](reference/a5/). The reference code reproduces the archived A5 features in every bit without librosa. The 20 fold models reproduce the published decisions, and an all-bearings model is included for deployment. Golden outputs cover every stage of five recordings. A float32 emulation of a port meets every tolerance on all 540 windows with the same 60 decisions.
-2. Port each stage to a pinned MicroPython + ulab build and check it with [`scripts/check_board.py`](scripts/check_board.py). A changed definition, such as a zero-padded FFT, becomes a named variant that is evaluated in its own right.
-3. Run the recordings on the board in batches (the WAVs total 19.2 MB, more than the flash), compare every recording's decision with the host, and measure time and memory per stage.
+2. **Done (13 to 14 Dec 2026):** each stage ported to MicroPython v1.29.0 (SPIRAM build, native emlearn modules where needed) and checked with [`scripts/check_board.py`](scripts/check_board.py) on the five golden recordings.
+3. **Done (14 to 15 Dec 2026, Gate 6):** all 60 recordings run on the board one at a time (the WAVs total 19.2 MB, more than the flash), each with its own held-out fold model. All 60 pass the checker; 58 of 60 decisions are correct, the PC result reproduced. About 118 s per 2 s window. Not real-time, no microphone, one data set.
 
 ## Reproduce
 
