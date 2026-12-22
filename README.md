@@ -4,7 +4,7 @@
 
 Can a microphone and a small microcontroller tell a healthy rolling bearing from a faulty one? This repository holds the master's thesis *Audio-Based Bearing Fault Detection on Resource-Constrained Microcontrollers: An Ablation-Driven Study* (Ramin Nassiri, OTH Regensburg, 2025). It contains:
 
-- **The thesis study:** an ablation of 93 configurations (104 logged runs) of compact DSP features and lightweight classifiers on the University of Ottawa bearing-sound dataset, and a MicroPython inference prototype for an ESP32-based M5Stack Core2.
+- **The thesis study:** an ablation of 86 distinct pipelines (93 configuration IDs and 104 logged runs) of compact DSP features and lightweight classifiers on the University of Ottawa bearing-sound dataset, and a MicroPython inference prototype for an ESP32-based M5Stack Core2.
 - **What you need to check it:** the original data split and run records, and a package that reproduces the thesis's two headline results (A8 GMM and A16 MLP) exactly and rebuilds 84 of the 86 ablation pipelines to their archived confusion counts.
 - **Stricter follow-up evaluations (2026, not part of the thesis):** every ablation pipeline re-tested on bearings unseen in training. Choosing among them without seeing the test bearing (nested selection) reaches 0.950 balanced accuracy, against 0.762 for logistic regression on RMS and kurtosis.
 
@@ -72,7 +72,7 @@ Details: [all 86 pipelines, nested selection and robustness checks](results/abla
 | On-device feature extraction | **Doesn't match the model.** The device computes 25 short-frame band energies; the model expects 25 window statistics. On-device accuracy has not been measured ([device notes](records/device/REPORT_DevicePhase.md)). |
 | Timing (WAV from flash) | About 64 ms per prediction call, including reloading the model JSON every time; about 11.2 s per feature frame, because a pure-Python DFT was used. |
 
-**Status (16 Dec 2026): the verified audio-to-decision path on an ESP32-DevKitC-VE exists** (2026 follow-up, details and limits in [board/README.md](board/README.md)).
+**Status (16 Dec 2026): board feature extraction and inference verified against the PC reference on an ESP32-DevKitC-VE; recording-level decisions are computed on the PC** (2026 follow-up, details and limits in [board/README.md](board/README.md)).
 1. **Done (18 Oct 2026):** the [decision contract](docs/DECISION_CONTRACT.md) and its frozen reference in [`reference/a5/`](reference/a5/). The reference code reproduces the archived A5 features in every bit without librosa. The 20 fold models reproduce the published decisions, and an all-bearings model is included for deployment. Golden outputs cover every stage of five recordings. A float32 emulation of a port meets every tolerance on all 540 windows with the same 60 decisions.
 2. **Done (13 to 14 Dec 2026):** each stage ported to MicroPython v1.29.0 (SPIRAM build, native emlearn modules where needed) and checked with [`scripts/check_board.py`](scripts/check_board.py) on the five golden recordings.
 3. **Done (14 to 15 Dec 2026, Gate 6):** all 60 recordings run on the board one at a time (the WAVs total 19.2 MB, more than the flash), each with its own held-out fold model. All 60 pass the checker; 58 of 60 decisions are correct, the PC result reproduced. About 118 s per 2 s window. Not real-time, no microphone, one data set.
@@ -100,6 +100,7 @@ python scripts/evaluate_ablation.py                    # ~75 min: all 86 ablatio
 | [`tests/`](tests/) | Reproduction, feature-cache, fold-integrity, ablation-rebuild, device-runtime, export, frozen-reference and board-checker tests, run by CI on pushes to `main` and on pull requests |
 | [`results/`](results/) | Follow-up evaluation results, the ablation table rebuilt from the run records, and all 86 ablation pipelines on unseen bearings |
 | [`reference/a5/`](reference/a5/) | The frozen A5 reference for a board port: models as JSON, golden outputs for every stage, features and decisions of all 60 recordings ([decision contract](docs/DECISION_CONTRACT.md)) |
+| [`board/`](board/) | 2026 ESP32-DevKitC-VE port, Gate 1–6 verification, recorded board outputs and limits |
 | [`records/`](records/) | Original research records: split manifests, 108 run folders, logs, device files, firmware notes |
 | [`01_uottawa_wavs/`](01_uottawa_wavs/) to [`07_confusion_matrices_full/`](07_confusion_matrices_full/) | The supplementary package as submitted: audio, segmentation, feature and ablation scripts, export, results, confusion matrices |
 | [`docs/`](docs/) | [Known issues](docs/KNOWN_ISSUES.md), [what has been validated](docs/VALIDATION.md), [running the scripts](docs/RUNNING.md), [the decision contract for a board port](docs/DECISION_CONTRACT.md) |
