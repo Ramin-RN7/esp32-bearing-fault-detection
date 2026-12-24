@@ -108,10 +108,9 @@ python scripts/evaluate_ablation.py                    # ~75 min: all 86 ablatio
 ## Thesis documents
 
 - [Thesis (PDF)](Master_Thesis_Audio_ESP32.pdf)
-- [Defense slides](Presentation%20Audio-Based%20Bearing%20Fault%20Detection.pptx)
 - [Supplementary-materials index](Supplementary_Materials_Index_Ramin_Nassiri_MEM_OTH_Regensburg.pdf)
 
-These are the documents as submitted and presented; the thesis PDF has the matriculation number and the signature removed. Some of their statements go beyond what the code and records show: the device-validation claims (Section 4.2, contribution 3 and slide 19), the 64 ms timing on slide 19, the "file-level F1" label of Table 3.1, and the feature table and data-preparation listing. [Known issues](docs/KNOWN_ISSUES.md#5-thesis-text-versus-code-and-records) lists each one. None of them changes the reproduced scores above.
+These are the documents as submitted; the thesis PDF has the matriculation number and the signature removed. Some statements in the thesis go beyond what the code and records show: the device-validation claims (Section 4.2 and contribution 3), the "file-level F1" label of Table 3.1, and the feature table and data-preparation listing. [Known issues](docs/KNOWN_ISSUES.md#5-thesis-text-versus-code-and-records) lists each one. None of them changes the reproduced scores above. The defense slides are no longer included, because several of them contradicted the thesis or the code; the same list says where.
 
 ## Data
 
@@ -124,7 +123,7 @@ Ramin Nassiri carried out the 2025 thesis work kept in [`records/`](records/) (t
 ## License and citation
 
 - **Code:** [MIT](LICENSE).
-- **Thesis PDF, presentation and supplementary index:** © Ramin Nassiri, all rights reserved.
+- **Thesis PDF and supplementary index:** © Ramin Nassiri, all rights reserved.
 - **Audio:** CC BY 4.0, as above.
 
 To cite this work, use [`CITATION.cff`](CITATION.cff) or GitHub's "Cite this repository" button.
